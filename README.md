@@ -27,10 +27,10 @@ java -cp out LabTests
 ### Screenshots
 
 #### Main Output
-![Main Output](docs/screenshots/main_output.png)
+![Main Output](docs/screenshots/main_output.jpg)
 
 #### LabTests Output
-![LabTests Output](docs/screenshots/tests_output.png)
+![LabTests Output](docs/screenshots/tests_output.jpg)
 
 ## 3. Design Questions & Reflection
 
